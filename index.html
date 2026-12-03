@@ -422,7 +422,9 @@
         Il riepilogo si aggiorna in tempo reale. Il tasso di risparmio diventa verde dal 20% in su.
         In alcuni mesi il saldo potrebbe risultare negativo per via della presenza di spese annuali / spese straordinarie.
         Compilando il bilancio ogni mese avrai una cognizione dei risparmi annuali.
-        I dati immessi non vengono salvati, quindi ti consigliamo di stampare o salvare il documento prodotto.
+        I dati immessi non vengono salvati, quindi ti consigliamo di stampare o salvare il documento prodotto.<br>
+        I dati precompilati riportano informazioni riguardanti stipendi e spesa media in Italia - Dati Istat (la media è influenzata dai redditi più elevati)
+        
       </p>
     </section>
   </div>
@@ -437,8 +439,8 @@
           color: "#1a73e8",
           open: true,
           fields: [
-            { key: "rent_mortgage", label: "Affitto o Mutuo", value: 100, min: 0, max: 2500, step: 10 },
-            { key: "utilities", label: "Bollette (Luce, Gas, Acqua, Fibra)", value: 100, min: 0, max: 1500, step: 5 },
+            { key: "rent_mortgage", label: "Affitto o Mutuo", value: 600, min: 0, max: 2500, step: 10 },
+            { key: "utilities", label: "Bollette (Luce, Gas, Acqua, Fibra)", value: 150, min: 0, max: 1500, step: 5 },
             { key: "condo", label: "Condominio", value: 100, min: 0, max: 800, step: 5 },
            
           ]
@@ -449,10 +451,10 @@
           color: "#0d9488",
           open: true,
           fields: [
-            { key: "groceries", label: "Spesa alimentare e prodotti casa", value: 150, min: 0, max: 1000, step: 5 },
-            { key: "clothing", label: "Abbigliamento e calzature", value: 200, min: 0, max: 2000, step: 5 },
-            { key: "non_essential", label: "Sigarette, alcolici ecc.", value: 50, min: 0, max: 500, step: 5 },
-            { key: "transport", label: "Carburante e Trasporti", value: 130, min: 0, max: 1000, step: 5 },
+            { key: "groceries", label: "Spesa alimentare e prodotti casa", value: 552, min: 0, max: 1000, step: 5 },
+            { key: "clothing", label: "Abbigliamento e calzature", value: 103, min: 0, max: 2000, step: 5 },
+            { key: "non_essential", label: "Beni non essenziali: Sigarette, alcolici ecc.", value: 50, min: 0, max: 500, step: 5 },
+            { key: "transport", label: "Carburante e Trasporti", value: 70, min: 0, max: 1000, step: 5 },
           ]
         },
         {
@@ -461,10 +463,10 @@
           color: "#800000",
           open: false,
           fields: [
-            { key: "school", label: "Scuola", value: 10, min: 0, max: 2000, step: 5 },
-            { key: "health", label: "Salute: farmaci, analisi ecc.", value: 100, min: 0, max: 3000, step: 5 },
-            { key: "dining", label: "Ristoranti", value: 10, min: 0, max: 3000, step: 5 },
-            { key: "leisure", label: "Sport e tempo libero", value: 10, min: 0, max: 2000, step: 5 },
+            { key: "school", label: "Scuola", value: 20, min: 0, max: 2000, step: 5 },
+            { key: "health", label: "Salute: farmaci, analisi ecc.", value: 60, min: 0, max: 3000, step: 5 },
+            { key: "dining", label: "Ristoranti", value: 164, min: 0, max: 3000, step: 5 },
+            { key: "leisure", label: "Sport e tempo libero", value: 60, min: 0, max: 2000, step: 5 },
           ]
         },
          {
@@ -484,10 +486,10 @@
           open: false,
           fields: [
             { key: "tax", label: "Tasse: Tari, Imu ecc.", value: 10, min: 0, max: 3000, step: 5 },
-            { key: "insurance", label: "Assicurazioni sulla casa", value: 100, min: 0, max: 1500, step: 5 },
-            { key: "restr", label: "Ristrutturazioni, riparazioni domestiche e acquisto elettrodomestici", value: 100, min: 0, max: 50000, step: 10 },
-            { key: "car_repair", label: "Bollo auto, assicurazione, riparazioni e manutenzione auto", value: 50, min: 0, max: 15000, step: 10 },
-            { key: "streaming", label: "Servizi digitali / canoni annuali", value: 10, min: 0, max: 1000, step: 5 }
+            { key: "insurance", label: "Assicurazioni sulla casa", value: 0, min: 0, max: 1500, step: 5 },
+            { key: "restr", label: "Ristrutturazioni, riparazioni domestiche e acquisto elettrodomestici", value: 0, min: 0, max: 50000, step: 10 },
+            { key: "car_repair", label: "Bollo auto, assicurazione, riparazioni e manutenzione auto", value: 0, min: 0, max: 15000, step: 10 },
+            { key: "streaming", label: "Servizi digitali / canoni annuali", value: 0, min: 0, max: 1000, step: 5 }
           ]
         }
       ]
